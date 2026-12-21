@@ -122,7 +122,7 @@
       <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button class="btn" type="submit" id="contact-submit">Send enquiry</button>
       <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-      <p class="form-fallback">Prefer email? Write to <a href="mailto:rwebforge@gmail.com?subject=Website%20enquiry">rwebforge@gmail.com</a> · <a href="https://github.com/hacktechj" target="_blank" rel="noopener">GitHub: hacktechj</a> · LinkedIn: Muhammad Rehman, Full-Stack Web Developer</p>
+      <p class="form-fallback">Prefer email? Write to <a href="mailto:rahmanarain7a@gmail.com?subject=Website%20enquiry">rahmanarain7a@gmail.com</a> · <a href="https://github.com/hacktechj" target="_blank" rel="noopener">GitHub: hacktechj</a> · LinkedIn: Muhammad Rehman, Full-Stack Web Developer</p>
       <!-- TODO: replace LinkedIn text with exact profile URL once Rahman confirms it; do not invent a slug. -->
     </form>
   </section>
@@ -147,7 +147,7 @@ document.getElementById('year').textContent=new Date().getFullYear();
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){status.textContent='Please enter a valid email address so I can reply.';status.className='form-status error';return;}
     btn.disabled=true;btn.textContent='Sending…';
     status.textContent='';status.className='form-status';
-    fetch('https://formsubmit.co/ajax/rwebforge@gmail.com',{
+    fetch('https://formsubmit.co/ajax/rahmanarain7a@gmail.com',{
       method:'POST',
       headers:{'Content-Type':'application/json','Accept':'application/json'},
       body:JSON.stringify({
@@ -169,7 +169,7 @@ document.getElementById('year').textContent=new Date().getFullYear();
       status.textContent='Thanks — your enquiry is on its way. I reply within one working day (European hours).';
       status.className='form-status success';
     }).catch(function(){
-      status.innerHTML='Sorry, that did not send. Please email me directly at <a href="mailto:rwebforge@gmail.com?subject=Website%20enquiry">rwebforge@gmail.com</a>.';
+      status.innerHTML='Sorry, that did not send. Please email me directly at <a href="mailto:rahmanarain7a@gmail.com?subject=Website%20enquiry">rahmanarain7a@gmail.com</a>.';
       status.className='form-status error';
     }).finally(function(){
       btn.disabled=false;btn.textContent='Send enquiry';
